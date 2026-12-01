@@ -33,9 +33,34 @@ cd tp1-crud
 docker compose up -d --build
 ```
 
-## Accès
-- Frontend : http://localhost:5173
-- Backend : http://localhost:3000
 
-## Auteur
-Mini Projet DevOps – 2026
+## 🚀 Accès aux services
+
+- Frontend : http://localhost:5173
+- Backend API : http://localhost:3000
+- API Products : http://localhost:3000/api/products
+- Jenkins Dashboard : http://localhost:8081
+
+## 🐳 Docker
+
+Docker est utilisé pour conteneuriser et exécuter les services du projet avec Docker Compose.
+
+Commandes utilisées :
+
+```bash
+docker compose up -d --build
+docker compose ps
+docker compose logs
+docker compose down
+```
+
+## ⚙️ Jenkins
+
+Jenkins est utilisé pour automatiser le pipeline CI/CD du projet.
+
+- Dashboard : http://localhost:8081
+- Pipeline : tp1-crud-pipeline
+- Fichier de configuration : Jenkinsfile
+
+Jenkins permet d'exécuter et de suivre les étapes du pipeline.
+
